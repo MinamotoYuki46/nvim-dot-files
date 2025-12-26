@@ -1,0 +1,14 @@
+# Neovim runtime files
+.undo/
+.swap/
+.backup/
+.shada
+.state/
+
+# Plugin managers
+lazy-lock.json
+packer_compiled.lua
+
+# OS junk
+.DS_Store
+Thumbs.db
